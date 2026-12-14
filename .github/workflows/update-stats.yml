@@ -1,0 +1,41 @@
+name: Update Codeforces stats
+
+on:
+  schedule:
+    - cron: "37 17 * * *"   # 23:07 IST daily, after most evening rounds
+  push:
+    branches: [main]
+    paths: ["problems/**"]  # refresh when you push a new solution
+  workflow_dispatch:         # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cf-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh stats block
+        run: python scripts/update_stats.py drrksh
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "stats: update Codeforces progress"
+          git push
