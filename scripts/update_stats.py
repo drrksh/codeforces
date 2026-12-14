@@ -60,7 +60,7 @@ def problem_url(p):
 
 
 def solution_path(p):
-    for ext in ("cpp", "c", "py"):
+    for ext in ("py", "cpp", "c"):
         rel = f"problems/{p['contestId']}/{p['index']}.{ext}"
         if os.path.exists(os.path.join(ROOT, rel)):
             return rel

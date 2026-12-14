@@ -1,6 +1,6 @@
 # Codeforces
 
-Solutions and notes from my competitive programming practice in C++, as prep for quant and HFT interviews.
+Solutions and notes from my competitive programming practice in Python, as prep for quant and HFT interviews.
 Profile: [drrksh](https://codeforces.com/profile/drrksh)
 
 <!-- CF-STATS:START -->
@@ -29,9 +29,9 @@ Profile: [drrksh](https://codeforces.com/profile/drrksh)
 
 ## How this repo works
 
-Each accepted solution goes in `problems/<contestId>/<index>.cpp`, e.g. `problems/1915/C.cpp` for problem 1915C.
+Each accepted solution goes in `problems/<contestId>/<index>.py`, e.g. `problems/1915/C.py` for problem 1915C.
 Each file opens with a short header: the problem link, its difficulty and tags, and the **key idea** in two or three lines, plus the time and space complexity.
-Start a new file from [`template.cpp`](template.cpp).
+Start a new file from [`template.py`](template.py). Submit as **PyPy 3-64** on Codeforces: it runs the same code several times faster than CPython.
 
 The stats above are refreshed by a GitHub Action every night at 23:07 IST, and again whenever a new solution is pushed.
 Problems with a write-up here are linked in the *Recent solves* table.
