@@ -8,23 +8,24 @@ Profile: [drrksh](https://codeforces.com/profile/drrksh)
 
 | Rating | Max | Rated contests | Solved | Last 30 days | Written up |
 |---|---|---|---|---|---|
-| — | — | 0 | 1 of 1 tried | 1 | 0 |
+| — | — | 0 | 2 of 2 tried | 2 | 0 |
 
 **By difficulty**
 
 | 800 |
 |---|
-| 1 |
+| 2 |
 
-**Top topics:** strings (1)
+**Top topics:** strings (1), brute force (1), greedy (1)
 
 **Recent solves**
 
 | Date | Problem | Difficulty | Notes |
 |---|---|---|---|
+| 14 Dec 2026 | [231A · Team](https://codeforces.com/contest/231/problem/A) | 800 | — |
 | 14 Dec 2026 | [71A · Way Too Long Words](https://codeforces.com/contest/71/problem/A) | 800 | — |
 
-<sub>Updated automatically from the Codeforces API · 14 Dec 2026, 11:04 IST</sub>
+<sub>Updated automatically from the Codeforces API · 15 Dec 2026, 18:59 IST</sub>
 <!-- CF-STATS:END -->
 
 ## How this repo works
